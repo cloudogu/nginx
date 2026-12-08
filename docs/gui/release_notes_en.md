@@ -2,7 +2,7 @@
 
 Below you will find the release notes for the Nginx-Dogu.
 
-Technical details on a release can be found in the corresponding [Changelog](https://docs.cloudogu.com/de/docs/dogus/nginx/CHANGELOG/).
+Technical details on a release can be found in the corresponding [Changelog](https://classic-docs.cloudogu.com/en/docs/dogus/nginx/CHANGELOG/).
 
 ## [Unreleased]
 
