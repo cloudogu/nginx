@@ -5,6 +5,8 @@ Below you will find the release notes for the Nginx-Dogu.
 Technical details on a release can be found in the corresponding [Changelog](https://classic-docs.cloudogu.com/en/docs/dogus/nginx/CHANGELOG/).
 
 ## [Unreleased]
+
+## [v1.30.9-1] - 2026-12-14
 ### Changed
 - We have only made technical changes. You can find more details in the changelogs.
 
