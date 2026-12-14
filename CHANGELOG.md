@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [v1.30.9-1] - 2026-12-14
+### Changed
+- [#164] Update nginx to v1.30.9
+
 ## [v1.30.8-1] - 2026-11-23
 ### Security
 - [#162] Fix [CVE-2026-132779](https://nvd.nist.gov/vuln/detail/CVE-2026-132779)

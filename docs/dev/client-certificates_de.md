@@ -49,7 +49,7 @@ wird in der `nginx.conf` eine Ausnahme für alle Requests erstellt, die aus dem 
 
 #### Split-DNS
 Damit das funktioniert, muss Split-DNS entsprechend konfiguriert sein.
-Bei der Installation des CES kann dies in der setup.json unter `useInternalIp` bzw. `internalIp` konfiguriert werden. Siehe: https://docs.cloudogu.com/de/docs/system-components/ces-setup/operations/setup-json/#useinternalip
+Bei der Installation des CES kann dies in der setup.json unter `useInternalIp` bzw. `internalIp` konfiguriert werden. Siehe: https://classic-docs.cloudogu.com/de/docs/system-components/ces-setup/operations/setup-json/#useinternalip
 
 Dabei wird dann ein entsprechender Eintrag in der `/etc/hosts` der CES-Instanz erzeugt.
 Um eine CES-Instanz nach der Installation für Split-DNS zu konfigurieren, muss für die interne IP ein entsprechender Eintrag in der `/etc/hosts` hinterlegt werden.

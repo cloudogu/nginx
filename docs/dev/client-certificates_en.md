@@ -50,7 +50,7 @@ an exception is created in `nginx.conf` for all requests originating from the in
 
 #### Split DNS
 For this to work, split DNS must be configured accordingly.
-When installing the CES, this can be configured in setup.json under `useInternalIp` or `internalIp`. See: https://docs.cloudogu.com/de/docs/system-components/ces-setup/operations/setup-json/#useinternalip
+When installing the CES, this can be configured in setup.json under `useInternalIp` or `internalIp`. See: https://classic-docs.cloudogu.com/en/docs/system-components/ces-setup/operations/setup-json/#useinternalip
 
 This creates a corresponding entry in the `/etc/hosts` of the CES instance.
 To configure a CES instance for split DNS after installation, a corresponding entry must be stored in `/etc/hosts` for the internal IP.
